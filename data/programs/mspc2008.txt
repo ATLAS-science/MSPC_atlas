@@ -1,0 +1,14 @@
+# MSPC 2008, held with ASPLOS 2008
+# source: https://dblp.org/db/conf/asplos/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Emery D. Berger {Emery D. Berger Dblpjixeeih} [organizer]; Brad Chen {Brad Chen Dblphdxdga} [organizer]
+@session Papers | 
+General and efficient locking without blocking | Yannis Smaragdakis {Yannis Smaragdakis Dblpsxysmaragdakis}; Anthony Kay {Anthony Kay Dblphexfihj}; Reimer Behrends {Reimer Behrends Dblpecxgbid}; Michal Young {Michal Young Dblpahxcjeg}
+Concurrency control with data coloring | Luis Ceze {Luis Ceze Dblpjfxfcgd}; Christoph von Praun {Christoph von Praun Dblpchxdiia}; Calin Cascaval {Calin Cascaval Dblpcxcalincascaval}; Pablo Montesinos {Pablo Montesinos Dblpijxgjjd}; Josep Torrellas {Josep Torrellas Dblptxjoseptorrellas}
+The potential for variable-granularity access tracking for optimistic parallelism | Mihai Burcea {Mihai Burcea Dblpidxdijj}; J. Gregory Steffan {J. Gregory Steffan Dblpsxjgregorysteffan}; Cristiana Amza {Cristiana Amza Dblpaxcristianaamza}
+Reasoning about the ARM weakly consistent memory model | Nathan Chong {Nathan Chong Dblpcbxbegh}; Samin Ishtiaq {Samin Ishtiaq Dblpejxfbaa}
+IWannaBit! | Cliff Click {Cliff Click Dblpdjxeejj}
+What can performance counters do for memory subsystem analysis? | Stéphane Eranian {Stéphane Eranian Dblpbixdefa}
+The case for simple, visible cache coherency | Robert Kunz {Robert Kunz Dblpcgxgjej}; Mark Horowitz {Mark Horowitz Dblphxmarkhorowitz}
+GC assertions: using the garbage collector to check heap properties | Edward Aftandilian {Edward Aftandilian Dblpjixfcec}; Samuel Z. Guyer {Samuel Z. Guyer Dblpedxcci}

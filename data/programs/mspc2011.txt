@@ -1,0 +1,18 @@
+# MSPC 2011, held with PLDI 2011
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Jeffrey S. Vetter {Jeffrey S. Vetter Dblpbdxfcia} [organizer]; Madanlal Musuvathi {Madanlal Musuvathi Dblpjfxgfhi} [organizer]; Xipeng Shen {Xipeng Shen Dblpdgxebhc} [organizer]
+@session Papers | 
+There is nothing wrong with out-of-thin-air: compiler optimization and memory models | Clark Verbrugge {Clark Verbrugge Dblpvxclarkverbrugge}; Allan Kielstra {Allan Kielstra Dblphixejda}; Yi Zhang {Yi Zhang Dblpgexgfee}
+A programming model for deterministic task parallelism | Polyvios Pratikakis {Polyvios Pratikakis Dblpidxdadb}; Hans Vandierendonck {Hans Vandierendonck Dblpdexbdfa}; Spyros Lyberis {Spyros Lyberis Dblpdgxbbadg}; Dimitrios S. Nikolopoulos {Dimitrios S. Nikolopoulos Dblpfaxbcdf}
+Performance implications of fence-based memory models | Hans-Juergen Boehm {Hans-Juergen Boehm Dblpedxcddj}
+How to fit program footprint curves | Xiaoya Xiang {Xiaoya Xiang Dblpghxjbbg}; Bin Bao {Bin Bao Dblpbjxjbbh}
+Extended sequential reasoning for data-race-free programs | Laura Effinger-Dean {Laura Effinger-Dean Dblpbbxeeaj}; Hans-Juergen Boehm {Hans-Juergen Boehm Dblpedxcddj}; Dhruva R. Chakrabarti {Dhruva R. Chakrabarti Dblpfcxjad}; Pramod G. Joisha {Pramod G. Joisha Dblpdhxcecg}
+Data-race exceptions have benefits beyond the memory model | Benjamin P. Wood {Benjamin P. Wood Dblpjexigdg}; Luis Ceze {Luis Ceze Dblpjfxfcgd}; Dan Grossman {Dan Grossman Dblpgxdangrossman}
+The impact of diverse memory architectures on multicore consumer software: an industrial perspective from the video games domain | George Russell {George Russell Dblpigxcage}; Colin Riley {Colin Riley Dblpbhxbgbd}; Neil Henning {Neil Henning Dblpacxbbadh}; Uwe Dolinsky {Uwe Dolinsky Dblpedxhiff}; Andrew Richards {Andrew Richards Dblpbjxgcaf}; Alastair F. Donaldson {Alastair F. Donaldson Dblpbbxfjdd}; Alexander S. van Amesfoort {Alexander S. van Amesfoort Dblpdixihg}
+Let there be light!: the future of memory systems is photonics and 3D stacking | Keren Bergman {Keren Bergman Dblpdexdcfh}; Gilbert Hendry {Gilbert Hendry Dblpdexhjdj}; Paul Hargrove {Paul Hargrove Dblpabxbhad}; John Shalf {John Shalf Dblpeaxcbjh}; Bruce L. Jacob {Bruce L. Jacob Dblpjexeagh}; K. Scott Hemmert {K. Scott Hemmert Dblpejxeebj}; Arun Rodrigues {Arun Rodrigues Dblpicxbdaa}; David R. Resnick {David R. Resnick Dblpfgxdiab}
+Minor memory references matter in collaborative caching | Xiaoming Gu {Xiaoming Gu Dblpchxcfcj}
+Garbage collection for multicore NUMA machines | Sven Auhagen {Sven Auhagen Dblpfexjghc}; Lars Bergstrom {Lars Bergstrom Dblpbixigba}; Matthew Fluet {Matthew Fluet Dblpfxmatthewfluet}; John H. Reppy {John H. Reppy Dblprxjohnhreppy}
+Deferred gratification: engineering for high performance garbage collection from the get go | Ivan Jibaja {Ivan Jibaja Dblpghxhhaf}; Stephen M. Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}; Mohammad R. Haghighat {Mohammad R. Haghighat Dblpicxbjbf}; Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}
+Approximating inclusion-based points-to analysis | Rupesh Nasre {Rupesh Nasre Dblpdbxfgjj}

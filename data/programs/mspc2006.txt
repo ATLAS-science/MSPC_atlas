@@ -1,0 +1,18 @@
+# MSPC 2006, held with ASPLOS 2006
+# source: https://dblp.org/db/conf/ACMmsp/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Antony L. Hosking {Antony L. Hosking Dblphxantonylhosking} [organizer]; Ali-Reza Adl-Tabatabai {Ali-Reza Adl-Tabatabai Dblpaxaradltabatabai} [organizer]
+@session Papers | 
+Deconstructing process isolation | Mark Aiken {Mark Aiken Dblpacxbfe}; Manuel Fähndrich {Manuel Fähndrich Dblpfxmanuelfahndrich}; Chris Hawblitzel {Chris Hawblitzel Dblpccxdafd}; Galen C. Hunt {Galen C. Hunt Dblpfixdibb}; James R. Larus {James R. Larus Dblplxjamesrlarus}
+Reliability-aware data placement for partial memory protection in embedded processors | Mojtaba Mehrara {Mojtaba Mehrara Dblpcbxceda}; Todd M. Austin {Todd M. Austin Dblpaxtoddmaustin}
+Smarter garbage collection with simplifiers | Melissa E. O'Neill {Melissa E. O'Neill Dblpjdxdgej}; F. Warren Burton {F. Warren Burton Dblpbxfwburton}
+Efficient pattern mining on shared memory systems: implications for chip multiprocessor architectures | Gregory Buehrer {Gregory Buehrer Dblpbxgbuehrer}; Yen-Kuang Chen {Yen-Kuang Chen Dblpeexeagf}; Srinivasan Parthasarathy {Srinivasan Parthasarathy Dblppxsparathasarathy}; Anthony D. Nguyen {Anthony D. Nguyen Dblpjixehde}; Amol Ghoting {Amol Ghoting Dblpgxamolghoting}; Daehyun Kim {Daehyun Kim Dblpifxfbejyb}
+Seven at one stroke: results from a cache-oblivious paradigm for scalable matrix algorithms | Michael D. Adams {Michael D. Adams Dblpdhxddbgyb}; David S. Wise {David S. Wise Dblpfgxefef}
+Implicit and explicit optimizations for stencil computations | Shoaib Kamil {Shoaib Kamil Dblpfhxdfcd}; Kaushik Datta {Kaushik Datta Dblpecxdfee}; Samuel Williams {Samuel Williams Dblpfhxec}; Leonid Oliker {Leonid Oliker Dblphexbiab}; John Shalf {John Shalf Dblpeaxcbjh}; Katherine A. Yelick {Katherine A. Yelick Dblpyxkayelick}
+Keynote talk challenges in chip multiprocessor memory systems | David A. Wood {David A. Wood Dblpwxdavidawood}
+What do high-level memory models mean for transactions? | Dan Grossman {Dan Grossman Dblpgxdangrossman}; Jeremy Manson {Jeremy Manson Dblphhxdedg}; William W. Pugh {William W. Pugh Dblppxwilliampugh}
+Memory models for open-nested transactions | Kunal Agrawal {Kunal Agrawal Dblpdfxjgc}; Charles E. Leiserson {Charles E. Leiserson Dblplxceleiserson}; Jim Sukha {Jim Sukha Dblpegxgeia}
+Atomicity via source-to-source translation | Benjamin Hindman {Benjamin Hindman Dblpfhxddfg}; Dan Grossman {Dan Grossman Dblpgxdangrossman}
+A flexible data to L2 cache mapping approach for future multicore processors | Lei Jin {Lei Jin Dblpfjxddejyc}; Hyunjin Lee {Hyunjin Lee Dblpifxbccgyg}; Sangyeun Cho {Sangyeun Cho Dblpaexhaab}
+A comprehensive study of hardware/software approaches to improve TLB performance for java applications on embedded systems | Jinzhan Peng {Jinzhan Peng Dblpfexgbgg}; Guei-Yuan Lueh {Guei-Yuan Lueh Dblpbexggcj}; Gansha Wu {Gansha Wu Dblpbixbhde}; Xiaogang Gou {Xiaogang Gou Dblpafxffhd}; Ryan N. Rakvic {Ryan N. Rakvic Dblpjixgcei}
