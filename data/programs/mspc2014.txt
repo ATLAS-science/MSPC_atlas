@@ -1,0 +1,14 @@
+# MSPC 2014, held with PLDI 2014
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Jeremy Singer {Jeremy Singer Dblpicxcbhg} [organizer]; Milind Kulkarni {Milind Kulkarni Dblpehxbaad} [organizer]; Tim Harris {Tim Harris Dblpgbxdide} [organizer]
+@session Papers | 
+A study of connected object locality in NUMA heaps | Khaled Alnowaiser {Khaled Alnowaiser Dblpbgcxjhcg}
+Affinity-based hash tables | Brian Gernhardt {Brian Gernhardt Dblpbgcxjhbb}; Rahman Lavaee {Rahman Lavaee Dblpbcaxhhab}; Chen Ding {Chen Ding Dblpidxciccyb}
+Feedback directed optimization of TCMalloc | Sangho Lee {Sangho Lee Dblpbhxfhacyf}; Teresa Johnson {Teresa Johnson Dblpahxhjaa}; Easwaran Raman {Easwaran Raman Dblpddxeadh}
+Main memory and cache performance of intel sandy bridge and AMD bulldozer | Daniel Molka {Daniel Molka Dblphfxhhfa}; Daniel Hackenberg {Daniel Hackenberg Dblpcixcdf}; Robert Schöne {Robert Schöne Dblphcxgbjc}
+Nonvolatile memory is a broken time machine | Benjamin Ransford {Benjamin Ransford Dblpaixfihd}; Brandon Lucia {Brandon Lucia Dblpbixgiab}
+O-structures: semantics for versioned memory | Eran Gilad {Eran Gilad Dblpbgcxjhfh}; Eric W. Mackay {Eric W. Mackay Dblpbgcxjhae}; Mark Oskin {Mark Oskin Dblpoxmarkoskin}; Yoav Etsion {Yoav Etsion Dblpijxgbaf}
+Outlawing ghosts: avoiding out-of-thin-air results | Hans-Juergen Boehm {Hans-Juergen Boehm Dblpedxcddj}; Brian Demsky {Brian Demsky Dblpehxddib}
+Trash in cache: detecting eternally silent stores | Jonathan A. Shidal {Jonathan A. Shidal Dblpbbfxijgd}; Zachary Gottlieb {Zachary Gottlieb Dblpbgcxjhdj}; Ron K. Cytron {Ron K. Cytron Dblpcxrcytron}; Krishna M. Kavi {Krishna M. Kavi Dblpkxkrishnamkavi}

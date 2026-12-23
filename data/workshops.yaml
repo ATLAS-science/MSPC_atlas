@@ -1,0 +1,23 @@
+# All MSPC workshops. host = the bigger conference it was held together with: pldi = PLDI (ACM SIGPLAN Conference on Programming Language Design and Implementation), asplos = ASPLOS (ACM International Conference on Architectural Support for Programming Languages and Operating Systems).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year (no field: it met on its own)
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 2002, dates: "June 16, 2002", place: "Berlin, Germany", web: "https://dblp.org/db/conf/iwmm/", program: "mspc2002.txt", checked: true, host: pldi}   # own number not known: MSPC
+- {n: 2, year: 2004, dates: "June 8, 2004", place: "Washington, DC, USA", web: "https://dblp.org/db/conf/ACMmsp/", program: "mspc2004.txt", checked: true, host: pldi}   # own number not known: MSPC
+- {n: 3, year: 2005, dates: "June 12, 2005", place: "Chicago, IL, USA", web: "https://dblp.org/db/conf/ACMmsp/", program: "mspc2005.txt", checked: true, host: pldi}   # own number not known: MSPC
+- {n: 4, year: 2006, dates: "October 11, 2006", place: "San Jose, CA, USA", web: "https://dblp.org/db/conf/ACMmsp/", program: "mspc2006.txt", checked: true, host: asplos}   # own number not known: MSPC
+- {n: 5, year: 2008, dates: "March 2, 2008", place: "Seattle, WA, USA", web: "https://dblp.org/db/conf/asplos/", program: "mspc2008.txt", checked: true, host: asplos}   # own number not known: MSPC
+- {n: 6, year: 2011, dates: "June 5, 2011", place: "San Jose, CA, USA", web: "https://dblp.org/db/conf/pldi/", program: "mspc2011.txt", checked: true, host: pldi}   # own number not known: MSPC
+- {n: 7, year: 2012, dates: "June 16, 2012", place: "Beijing, China", web: "https://dblp.org/db/conf/pldi/", program: "mspc2012.txt", checked: true, host: pldi}   # own number not known: MSPC
+- {n: 8, year: 2013, dates: "June 21, 2013", place: "Seattle, WA, USA", web: "https://dblp.org/db/conf/pldi/", program: "mspc2013.txt", checked: true, host: pldi}   # own number not known: MSPC
+- {n: 9, year: 2014, dates: "June 13, 2014", place: "Edinburgh, UK", web: "https://dblp.org/db/conf/pldi/", program: "mspc2014.txt", checked: true, host: pldi}   # own number not known: MSPC

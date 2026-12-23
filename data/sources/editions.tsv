@@ -1,0 +1,11 @@
+# One row per edition of MSPC (MSP). Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2002	0	pldi	June 16, 2002	Berlin, Germany	https://dblp.org/db/conf/iwmm/
+2	2004	0	pldi	June 8, 2004	Washington, DC, USA	https://dblp.org/db/conf/ACMmsp/
+3	2005	0	pldi	June 12, 2005	Chicago, IL, USA	https://dblp.org/db/conf/ACMmsp/
+4	2006	0	asplos	October 11, 2006	San Jose, CA, USA	https://dblp.org/db/conf/ACMmsp/
+5	2008	0	asplos	March 2, 2008	Seattle, WA, USA	https://dblp.org/db/conf/asplos/
+6	2011	0	pldi	June 5, 2011	San Jose, CA, USA	https://dblp.org/db/conf/pldi/
+7	2012	0	pldi	June 16, 2012	Beijing, China	https://dblp.org/db/conf/pldi/
+8	2013	0	pldi	June 21, 2013	Seattle, WA, USA	https://dblp.org/db/conf/pldi/
+9	2014	0	pldi	June 13, 2014	Edinburgh, UK	https://dblp.org/db/conf/pldi/

@@ -1,0 +1,16 @@
+# MSPC 2013, held with PLDI 2013
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+APE: accelerator processor extensions to optimize data-compute co-location | Ganesh Venkatesh {Ganesh Venkatesh Dblpfixddjd}
+A study of data structures with a deep heap shape | Haggai Eran {Haggai Eran Dblpcfxdgej}; Erez Petrank {Erez Petrank Dblpcjxdcih}
+Introducing kernel-level page reuse for high performance computing | Sébastien Valat {Sébastien Valat Dblpbdjxcehh}; Marc Pérache {Marc Pérache Dblpjgxgiab}; William Jalby {William Jalby Dblpadxgcee}
+A low overhead method for recovering unused memory inside regions | Matthew Davis {Matthew Davis Dblphhxbaaebyb}; Peter Schachte {Peter Schachte Dblphbxcbe}; Zoltan Somogyi {Zoltan Somogyi Dblpsxzoltansomogyi}; Harald Søndergaard {Harald Søndergaard Dblpsxharaldsondergaard}
+Software-controlled transparent management of heterogeneous memory resources in virtualized systems | Min Lee {Min Lee Dblpbfxffdg}; Vishal Gupta {Vishal Gupta Dblpggxgbhayb}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+Program-centric cost models for locality | Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}; Jeremy T. Fineman {Jeremy T. Fineman Dblpdhxcigi}; Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}; Harsha Vardhan Simhadri {Harsha Vardhan Simhadri Dblpbdxhcbg}
+A new perspective on processing-in-memory architecture design | Dong Ping Zhang {Dong Ping Zhang Dblpejxcaaf}; Nuwan Jayasena {Nuwan Jayasena Dblpbfxbijc}; Alexander Lyashevsky {Alexander Lyashevsky Dblpbdjxcfeh}; Joseph L. Greathouse {Joseph L. Greathouse Dblpbfxcaab}; Mitesh R. Meswani {Mitesh R. Meswani Dblphjxjjgj}; Mark Nutter {Mark Nutter Dblpifxeecc}; Mike Ignatowski {Mike Ignatowski Dblpadxcjeb}
+A coldness metric for cache optimization | Raj Parihar {Raj Parihar Dblpcexbahac}; Chen Ding {Chen Ding Dblpidxciccyb}; Michael C. Huang {Michael C. Huang Dblpeaxbife}
+All-window data liveness | Pengcheng Li {Pengcheng Li Dblphgxhfjayb}; Chen Ding {Chen Ding Dblpidxciccyb}
+Software-level scheduling to exploit non-uniformly shared data cache on GPGPU | Bo Wu {Bo Wu Dblpehxgfdeyc}; Weilin Wang {Weilin Wang Dblpdaxbj}; Xipeng Shen {Xipeng Shen Dblpdgxebhc}
+Cache rationing for multicore | Jacob Brock {Jacob Brock Dblpbdaxhiaf}; Chen Ding {Chen Ding Dblpidxciccyb}
+Analyzing locality of memory references in GPU architectures | Saurabh Gupta {Saurabh Gupta Dblpagxfiedyc}; Ping Xiang {Ping Xiang Dblpgaxghda}; Huiyang Zhou {Huiyang Zhou Dblpjbxdbbb}

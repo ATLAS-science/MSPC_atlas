@@ -1,0 +1,14 @@
+# MSPC 2002, held with PLDI 2002
+# source: https://dblp.org/db/conf/iwmm/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Compiler-directed run-time monitoring of program data access | Chen Ding {Chen Ding Dblpidxciccyb}; Yutao Zhong {Yutao Zhong Dblpfbxdbhi}
+Automatic pool allocation for disjoint data structures | Chris Lattner {Chris Lattner Dblpiixfghg}; Vikram S. Adve {Vikram S. Adve Dblphixeedi}
+Older-first garbage collection in practice: evaluation in Java Virtual Machine | Darko Stefanovic {Darko Stefanovic Dblpsxdarkostefanovic}; Matthew Hertz {Matthew Hertz Dblpacxgajf}; Stephen M. Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}; Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}; J. Eliot B. Moss {J. Eliot B. Moss Dblpmxjeliotbmoss}
+Calculating stack distances efficiently | George Almási {George Almási Dblpaxgeorgealmasi}; Calin Cascaval {Calin Cascaval Dblpcxcalincascaval}; David A. Padua {David A. Padua Dblppxdavidapadua}
+The cache behaviour of large lazy functional programs on stock hardware | Nicholas Nethercote {Nicholas Nethercote Dblpehxddg}; Alan Mycroft {Alan Mycroft Dblpmxalanmycroft}
+From simulation to practice: cache performance study of a Prolog system | Ricardo Lopes {Ricardo Lopes Dblpihxgbfe}; Luís Fernando Castro {Luís Fernando Castro Dblpchxgijh}; Vítor Santos Costa {Vítor Santos Costa Dblphbxbcbd}
+Multi-ovjective abstract data type refinement for mapping tables in telecom network applications | Chantal Ykman-Couvreur {Chantal Ykman-Couvreur Dblpfhxfjij}; Jurgen Lambrecht {Jurgen Lambrecht Dblpijxeebe}; A. Van Der Togt {A. Van Der Togt Dblpccxffcc}; Francky Catthoor {Francky Catthoor Dblpgbxddac}
+A proposal for a new hardware cache monitoring architecture | Martin Schulz {Martin Schulz Dblpahxgffj}; Jie Tao {Jie Tao Dblpagxcjcgyb}; Jürgen Jeitner {Jürgen Jeitner Dblpdaxddjb}; Wolfgang Karl {Wolfgang Karl Dblpfcxghbh}
+The performance advantage of applying compression to the memory system | Nihar R. Mahapatra {Nihar R. Mahapatra Dblpdgxhcc}; Jiangjiang Liu {Jiangjiang Liu Dblpbixcfecyc}; Krishnan Sundaresan {Krishnan Sundaresan Dblpffxeghb}
+An efficient static analysis algorithm to detect redundant memory operations | Keith D. Cooper {Keith D. Cooper Dblpcxkeithdcooper}; Li Xu {Li Xu Dblpifxcbgi}

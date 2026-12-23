@@ -1,0 +1,22 @@
+# Settings of the MSPC (MSP) atlas. Read by tools/build_atlas.py.
+id: mspc
+short: "MSPC (MSP)"
+name: "Workshop on Memory Systems Performance and Correctness"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/MSPC_atlas
+site: https://atlas-science.github.io/MSPC_atlas/
+intro: >-
+  Every circle is a person who took part in MSPC (MSP), the Workshop on Memory Systems Performance and Correctness:
+  a workshop on computer memory: how to make it fast and how to be sure that programs use it rightly; until 2005 it was the Workshop on Memory System Performance (MSP).
+  It met with PLDI, and in 2006 and 2008 with ASPLOS, a conference where hardware, languages and operating systems meet.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers and the names of the chairs come from dblp (https://dblp.org/db/conf/ACMmsp/ and https://dblp.org/db/conf/pldi/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the chairs of 2002 and 2013, and the talks without a paper.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

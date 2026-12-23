@@ -1,0 +1,116 @@
+# One row per programme item of MSPC (MSP). Read by tools/import_items.py.
+year	kind	title	people	source
+2002	session	Papers		https://dblp.org/db/conf/iwmm/
+2002	paper	Compiler-directed run-time monitoring of program data access	Chen Ding#83/2822-1;Yutao Zhong#51/3178	https://dblp.org/db/conf/iwmm/
+2002	paper	Automatic pool allocation for disjoint data structures	Chris Lattner#88/5676;Vikram S. Adve#78/4438	https://dblp.org/db/conf/iwmm/
+2002	paper	Older-first garbage collection in practice: evaluation in Java Virtual Machine	Darko Stefanovic#s/DarkoStefanovic;Matthew Hertz#02/6095;Stephen M. Blackburn#b/StephenMBlackburn;Kathryn S. McKinley#m/KSMcKinley;J. Eliot B. Moss#m/JEliotBMoss	https://dblp.org/db/conf/iwmm/
+2002	paper	Calculating stack distances efficiently	George Almási#a/GeorgeAlmasi;Calin Cascaval#c/CalinCascaval;David A. Padua#p/DavidAPadua	https://dblp.org/db/conf/iwmm/
+2002	paper	The cache behaviour of large lazy functional programs on stock hardware	Nicholas Nethercote#47/336;Alan Mycroft#m/AlanMycroft	https://dblp.org/db/conf/iwmm/
+2002	paper	From simulation to practice: cache performance study of a Prolog system	Ricardo Lopes#87/6154;Luís Fernando Castro#27/6897;Vítor Santos Costa#71/1213	https://dblp.org/db/conf/iwmm/
+2002	paper	Multi-ovjective abstract data type refinement for mapping tables in telecom network applications	Chantal Ykman-Couvreur#57/5989;Jurgen Lambrecht#89/4414;A. Van Der Togt#22/5522;Francky Catthoor#61/3302	https://dblp.org/db/conf/iwmm/
+2002	paper	A proposal for a new hardware cache monitoring architecture	Martin Schulz#07/6559;Jie Tao#06/2926-1;Jürgen Jeitner#30/3391;Wolfgang Karl#52/6717	https://dblp.org/db/conf/iwmm/
+2002	paper	The performance advantage of applying compression to the memory system	Nihar R. Mahapatra#36/722;Jiangjiang Liu#18/2542-2;Krishnan Sundaresan#55/4671	https://dblp.org/db/conf/iwmm/
+2002	paper	An efficient static analysis algorithm to detect redundant memory operations	Keith D. Cooper#c/KeithDCooper;Li Xu#85/2168	https://dblp.org/db/conf/iwmm/
+2004	session	Organizers		https://dblp.org/db/conf/ACMmsp/
+2004	talk	Organizing committee	Chen Ding [organizer]#83/2822;Stephen M. Blackburn [organizer]#b/StephenMBlackburn	https://dblp.org/db/conf/ACMmsp/
+2004	session	Papers		https://dblp.org/db/conf/ACMmsp/
+2004	paper	Instruction combining for coalescing memory accesses using global code motion	Motohiro Kawahito#72/2233;Hideaki Komatsu#21/5284;Toshio Nakatani#57/6609	https://dblp.org/db/conf/ACMmsp/
+2004	paper	Automatic blocking of QR and LU factorizations for locality	Qing Yi#64/3448;Ken Kennedy#k/KenKennedy;Haihang You#89/4494;Keith Seymour#69/2892;Jack J. Dongarra#d/JackDongarra	https://dblp.org/db/conf/ACMmsp/
+2004	paper	Metrics and models for reordering transformations	Michelle Mills Strout#06/29;Paul D. Hovland#79/3143	https://dblp.org/db/conf/ACMmsp/
+2004	paper	Polar opposites: next generation languages and architectures	Kathryn S. McKinley#m/KSMcKinley	https://dblp.org/db/conf/ACMmsp/
+2004	paper	Improving trace cache hit rates using the sliding window fill mechanism and fill select table	Muhammad Shaaban#01/5;Edward Mulrane#37/4525	https://dblp.org/db/conf/ACMmsp/
+2004	paper	An empirical performance analysis of commodity memories in commodity servers	Darren J. Kerbyson#61/4750;Michael Lang#00/1679;Gene Patino#95/6363;Hossein Amidi#96/3517	https://dblp.org/db/conf/ACMmsp/
+2004	paper	Programmer specified pointer independence	David Koes#k/DavidRyanKoes;Mihai Budiu#b/MihaiBudiu;Girish Venkataramani#81/5677	https://dblp.org/db/conf/ACMmsp/
+2004	paper	Reuse-distance-based miss-rate prediction on a per instruction basis	Changpeng Fang#25/1141;Steve Carr#64/4408;Soner Önder#79/6333;Zhenlin Wang#88/5294-3	https://dblp.org/db/conf/ACMmsp/
+2005	session	Organizers		https://dblp.org/db/conf/ACMmsp/
+2005	talk	Organizing committee	Brad Calder [organizer]#c/BradCalder;Benjamin G. Zorn [organizer]#z/BGZorn	https://dblp.org/db/conf/ACMmsp/
+2005	session	Papers		https://dblp.org/db/conf/ACMmsp/
+2005	paper	Recursive data structure profiling	Easwaran Raman#33/4037;David I. August#19/5025	https://dblp.org/db/conf/ACMmsp/
+2005	paper	Application analysis using memory pressure	Kartik Sudeep#10/1113;Ahmed Gheith#07/1342	https://dblp.org/db/conf/ACMmsp/
+2005	paper	Transparent pointer compression for linked data structures	Chris Lattner#88/5676;Vikram S. Adve#78/4438	https://dblp.org/db/conf/ACMmsp/
+2005	paper	Impact of modern memory subsystems on cache optimizations for stencil computations	Shoaib Kamil#57/3523;Parry Husbands#82/1149;Leonid Oliker#74/1801;John Shalf#40/2197;Katherine A. Yelick#y/KAYelick	https://dblp.org/db/conf/ACMmsp/
+2005	paper	Performance characteristics of MAUI: an intelligent memory system architecture	Justin Teller#86/1882;Charles B. Silio Jr.#45/801;Bruce L. Jacob#94/4067	https://dblp.org/db/conf/ACMmsp/
+2005	paper	On the importance of optimizing the configuration of stream prefetchers	Ilya Ganusov#80/4703;Martin Burtscher#93/903	https://dblp.org/db/conf/ACMmsp/
+2005	paper	Gated memory control for memory monitoring, leak detection and garbage collection	Chen Ding#83/2822-1;Chengliang Zhang#65/1556;Xipeng Shen#36/4172;Mitsunori Ogihara#o/MitsunoriOgihara	https://dblp.org/db/conf/ACMmsp/
+2005	paper	A locality-improving dynamic memory allocator	Yi Feng#39/6758;Emery D. Berger#98/4487	https://dblp.org/db/conf/ACMmsp/
+2006	session	Organizers		https://dblp.org/db/conf/ACMmsp/
+2006	talk	Organizing committee	Antony L. Hosking [organizer]#h/AntonyLHosking;Ali-Reza Adl-Tabatabai [organizer]#a/ARAdlTabatabai	https://dblp.org/db/conf/ACMmsp/
+2006	session	Papers		https://dblp.org/db/conf/ACMmsp/
+2006	paper	Deconstructing process isolation	Mark Aiken#02/154;Manuel Fähndrich#f/ManuelFahndrich;Chris Hawblitzel#22/3053;Galen C. Hunt#58/3811;James R. Larus#l/JamesRLarus	https://dblp.org/db/conf/ACMmsp/
+2006	paper	Reliability-aware data placement for partial memory protection in embedded processors	Mojtaba Mehrara#21/2430;Todd M. Austin#a/ToddMAustin	https://dblp.org/db/conf/ACMmsp/
+2006	paper	Smarter garbage collection with simplifiers	Melissa E. O'Neill#93/3649;F. Warren Burton#b/FWBurton	https://dblp.org/db/conf/ACMmsp/
+2006	paper	Efficient pattern mining on shared memory systems: implications for chip multiprocessor architectures	Gregory Buehrer#b/GBuehrer;Yen-Kuang Chen#44/4065;Srinivasan Parthasarathy#p/SParathasarathy;Anthony D. Nguyen#98/4734;Amol Ghoting#g/AmolGhoting;Daehyun Kim#85/5149-1	https://dblp.org/db/conf/ACMmsp/
+2006	paper	Seven at one stroke: results from a cache-oblivious paradigm for scalable matrix algorithms	Michael D. Adams#37/3316-1;David S. Wise#56/4545	https://dblp.org/db/conf/ACMmsp/
+2006	paper	Implicit and explicit optimizations for stencil computations	Shoaib Kamil#57/3523;Kaushik Datta#42/3544;Samuel Williams#57/42;Leonid Oliker#74/1801;John Shalf#40/2197;Katherine A. Yelick#y/KAYelick	https://dblp.org/db/conf/ACMmsp/
+2006	paper	Keynote talk challenges in chip multiprocessor memory systems	David A. Wood#w/DavidAWood	https://dblp.org/db/conf/ACMmsp/
+2006	paper	What do high-level memory models mean for transactions?	Dan Grossman#g/DanGrossman;Jeremy Manson#77/3436;William W. Pugh#p/WilliamPugh	https://dblp.org/db/conf/ACMmsp/
+2006	paper	Memory models for open-nested transactions	Kunal Agrawal#35/962;Charles E. Leiserson#l/CELeiserson;Jim Sukha#46/6480	https://dblp.org/db/conf/ACMmsp/
+2006	paper	Atomicity via source-to-source translation	Benjamin Hindman#57/3356;Dan Grossman#g/DanGrossman	https://dblp.org/db/conf/ACMmsp/
+2006	paper	A flexible data to L2 cache mapping approach for future multicore processors	Lei Jin#59/3349-2;Hyunjin Lee#85/1226-6;Sangyeun Cho#04/7001	https://dblp.org/db/conf/ACMmsp/
+2006	paper	A comprehensive study of hardware/software approaches to improve TLB performance for java applications on embedded systems	Jinzhan Peng#54/6166;Guei-Yuan Lueh#14/6629;Gansha Wu#18/1734;Xiaogang Gou#05/5573;Ryan N. Rakvic#98/6248	https://dblp.org/db/conf/ACMmsp/
+2008	session	Organizers		https://dblp.org/db/conf/asplos/
+2008	talk	Organizing committee	Emery D. Berger [organizer]#98/4487;Brad Chen [organizer]#73/360	https://dblp.org/db/conf/asplos/
+2008	session	Papers		https://dblp.org/db/conf/asplos/
+2008	paper	General and efficient locking without blocking	Yannis Smaragdakis#s/YSmaragdakis;Anthony Kay#74/5879;Reimer Behrends#42/6183;Michal Young#07/2946	https://dblp.org/db/conf/asplos/
+2008	paper	Concurrency control with data coloring	Luis Ceze#95/5263;Christoph von Praun#27/3880;Calin Cascaval#c/CalinCascaval;Pablo Montesinos#89/6993;Josep Torrellas#t/JosepTorrellas	https://dblp.org/db/conf/asplos/
+2008	paper	The potential for variable-granularity access tracking for optimistic parallelism	Mihai Burcea#83/3899;J. Gregory Steffan#s/JGregorySteffan;Cristiana Amza#a/CristianaAmza	https://dblp.org/db/conf/asplos/
+2008	paper	Reasoning about the ARM weakly consistent memory model	Nathan Chong#21/1467;Samin Ishtiaq#49/5100	https://dblp.org/db/conf/asplos/
+2008	paper	IWannaBit!	Cliff Click#39/4499	https://dblp.org/db/conf/asplos/
+2008	paper	What can performance counters do for memory subsystem analysis?	Stéphane Eranian#18/3450	https://dblp.org/db/conf/asplos/
+2008	paper	The case for simple, visible cache coherency	Robert Kunz#26/6949;Mark Horowitz#h/MarkHorowitz	https://dblp.org/db/conf/asplos/
+2008	paper	GC assertions: using the garbage collector to check heap properties	Edward Aftandilian#98/5242;Samuel Z. Guyer#43/228	https://dblp.org/db/conf/asplos/
+2011	session	Organizers		https://dblp.org/db/conf/pldi/
+2011	talk	Organizing committee	Jeffrey S. Vetter [organizer]#13/5280;Madanlal Musuvathi [organizer]#95/6578;Xipeng Shen [organizer]#36/4172	https://dblp.org/db/conf/pldi/
+2011	session	Papers		https://dblp.org/db/conf/pldi/
+2011	paper	There is nothing wrong with out-of-thin-air: compiler optimization and memory models	Clark Verbrugge#v/ClarkVerbrugge;Allan Kielstra#78/4930;Yi Zhang#64/6544	https://dblp.org/db/conf/pldi/
+2011	paper	A programming model for deterministic task parallelism	Polyvios Pratikakis#83/3031;Hans Vandierendonck#34/1350;Spyros Lyberis#36/11036;Dimitrios S. Nikolopoulos#50/1235	https://dblp.org/db/conf/pldi/
+2011	paper	Performance implications of fence-based memory models	Hans-Juergen Boehm#43/2339	https://dblp.org/db/conf/pldi/
+2011	paper	How to fit program footprint curves	Xiaoya Xiang#67/9116;Bin Bao#19/9117	https://dblp.org/db/conf/pldi/
+2011	paper	Extended sequential reasoning for data-race-free programs	Laura Effinger-Dean#11/4409;Hans-Juergen Boehm#43/2339;Dhruva R. Chakrabarti#52/903;Pramod G. Joisha#37/2426	https://dblp.org/db/conf/pldi/
+2011	paper	Data-race exceptions have benefits beyond the memory model	Benjamin P. Wood#94/8636;Luis Ceze#95/5263;Dan Grossman#g/DanGrossman	https://dblp.org/db/conf/pldi/
+2011	paper	The impact of diverse memory architectures on multicore consumer software: an industrial perspective from the video games domain	George Russell#86/2064;Colin Riley#17/1613;Neil Henning#02/11037;Uwe Dolinsky#43/7855;Andrew Richards#19/6205;Alastair F. Donaldson#11/5933;Alexander S. van Amesfoort#38/876	https://dblp.org/db/conf/pldi/
+2011	paper	Let there be light!: the future of memory systems is photonics and 3D stacking	Keren Bergman#34/3257;Gilbert Hendry#34/7939;Paul Hargrove#01/1703;John Shalf#40/2197;Bruce L. Jacob#94/4067;K. Scott Hemmert#49/4419;Arun Rodrigues#82/1300;David R. Resnick#56/3801	https://dblp.org/db/conf/pldi/
+2011	paper	Minor memory references matter in collaborative caching	Xiaoming Gu#27/2529	https://dblp.org/db/conf/pldi/
+2011	paper	Garbage collection for multicore NUMA machines	Sven Auhagen#54/9672;Lars Bergstrom#18/8610;Matthew Fluet#f/MatthewFluet;John H. Reppy#r/JohnHReppy	https://dblp.org/db/conf/pldi/
+2011	paper	Deferred gratification: engineering for high performance garbage collection from the get go	Ivan Jibaja#67/7705;Stephen M. Blackburn#b/StephenMBlackburn;Mohammad R. Haghighat#82/1915;Kathryn S. McKinley#m/KSMcKinley	https://dblp.org/db/conf/pldi/
+2011	paper	Approximating inclusion-based points-to analysis	Rupesh Nasre#31/5699	https://dblp.org/db/conf/pldi/
+2012	session	Organizers		https://dblp.org/db/conf/pldi/
+2012	talk	Organizing committee	Lixin Zhang [organizer]#52/5615;Onur Mutlu [organizer]#m/OnurMutlu	https://dblp.org/db/conf/pldi/
+2012	session	Papers		https://dblp.org/db/conf/pldi/
+2012	paper	Can parallel data structures rely on automatic memory managers?	Erez Petrank#29/3287	https://dblp.org/db/conf/pldi/
+2012	paper	Identifying optimal multicore cache hierarchies for loop-based parallel programs via reuse distance analysis	Meng-Ju Wu#18/10702;Donald Yeung#y/DonaldYeung	https://dblp.org/db/conf/pldi/
+2012	paper	Can seqlocks get along with programming language memory models?	Hans-Juergen Boehm#43/2339	https://dblp.org/db/conf/pldi/
+2012	paper	Rank idle time prediction driven last-level cache writeback	Zhe Wang#75/3158-23;Samira Manabi Khan#01/9032;Daniel A. Jiménez#96/2151	https://dblp.org/db/conf/pldi/
+2012	paper	Trace-driven simulation of memory system scheduling in multithread application	Pengfei Zhu#40/6172;Mingyu Chen#62/5558;Yungang Bao#08/6937;Licheng Chen#71/9707;Yongbing Huang#89/8378	https://dblp.org/db/conf/pldi/
+2012	paper	Parallel memory defragmentation on a GPU	Ronald Veldema#25/1583;Michael Philippsen#93/1672	https://dblp.org/db/conf/pldi/
+2012	paper	Analysis of pure methods using garbage collection	Erik Österlund#120/0823;Welf Löwe#l/WelfLowe	https://dblp.org/db/conf/pldi/
+2012	paper	Towards region-based memory management for Go	Matthew Davis#77/10041-1;Peter Schachte#71/214;Zoltan Somogyi#s/ZoltanSomogyi;Harald Søndergaard#s/HaraldSondergaard	https://dblp.org/db/conf/pldi/
+2012	paper	A higher order theory of locality	Chen Ding#83/2822-1;Xiaoya Xiang#67/9116	https://dblp.org/db/conf/pldi/
+2012	paper	Supporting virtual memory in GPGPU without supporting precise exceptions	Hyesoon Kim#87/5743	https://dblp.org/db/conf/pldi/
+2012	paper	A study towards optimal data layout for GPU computing	Eddy Z. Zhang#93/1040;Han Li#07/1429;Xipeng Shen#36/4172	https://dblp.org/db/conf/pldi/
+2012	paper	Design space exploration of memory model for heterogeneous computing	Jieun Lim#120/0773-1;Hyesoon Kim#87/5743	https://dblp.org/db/conf/pldi/
+2012	paper	Defensive loop tiling for multi-core processor	Bin Bao#19/9117;Xiaoya Xiang#67/9116	https://dblp.org/db/conf/pldi/
+2013	session	Papers		https://dblp.org/db/conf/pldi/
+2013	paper	APE: accelerator processor extensions to optimize data-compute co-location	Ganesh Venkatesh#58/3393	https://dblp.org/db/conf/pldi/
+2013	paper	A study of data structures with a deep heap shape	Haggai Eran#25/3649;Erez Petrank#29/3287	https://dblp.org/db/conf/pldi/
+2013	paper	Introducing kernel-level page reuse for high performance computing	Sébastien Valat#139/2477;Marc Pérache#96/6801;William Jalby#03/6244	https://dblp.org/db/conf/pldi/
+2013	paper	A low overhead method for recovering unused memory inside regions	Matthew Davis#77/10041-1;Peter Schachte#71/214;Zoltan Somogyi#s/ZoltanSomogyi;Harald Søndergaard#s/HaraldSondergaard	https://dblp.org/db/conf/pldi/
+2013	paper	Software-controlled transparent management of heterogeneous memory resources in virtualized systems	Min Lee#15/5536;Vishal Gupta#66/6170-1;Karsten Schwan#s/KarstenSchwan	https://dblp.org/db/conf/pldi/
+2013	paper	Program-centric cost models for locality	Guy E. Blelloch#b/GEBlelloch;Jeremy T. Fineman#37/2868;Phillip B. Gibbons#g/PhillipBGibbons;Harsha Vardhan Simhadri#13/7216	https://dblp.org/db/conf/pldi/
+2013	paper	A new perspective on processing-in-memory architecture design	Dong Ping Zhang#49/2005;Nuwan Jayasena#15/1892;Alexander Lyashevsky#139/2547;Joseph L. Greathouse#15/2001;Mitesh R. Meswani#79/9969;Mark Nutter#85/4422;Mike Ignatowski#03/2941	https://dblp.org/db/conf/pldi/
+2013	paper	A coldness metric for cache optimization	Raj Parihar#24/10702;Chen Ding#83/2822-1;Michael C. Huang#40/1854	https://dblp.org/db/conf/pldi/
+2013	paper	All-window data liveness	Pengcheng Li#76/7590-1;Chen Ding#83/2822-1	https://dblp.org/db/conf/pldi/
+2013	paper	Software-level scheduling to exploit non-uniformly shared data cache on GPGPU	Bo Wu#47/6534-2;Weilin Wang#30/19;Xipeng Shen#36/4172	https://dblp.org/db/conf/pldi/
+2013	paper	Cache rationing for multicore	Jacob Brock#130/7805;Chen Ding#83/2822-1	https://dblp.org/db/conf/pldi/
+2013	paper	Analyzing locality of memory references in GPU architectures	Saurabh Gupta#06/5843-2;Ping Xiang#60/6730;Huiyang Zhou#91/3111	https://dblp.org/db/conf/pldi/
+2014	session	Organizers		https://dblp.org/db/conf/pldi/
+2014	talk	Organizing committee	Jeremy Singer [organizer]#82/2176;Milind Kulkarni [organizer]#47/1003;Tim Harris [organizer]#61/3834	https://dblp.org/db/conf/pldi/
+2014	session	Papers		https://dblp.org/db/conf/pldi/
+2014	paper	A study of connected object locality in NUMA heaps	Khaled Alnowaiser#162/9726	https://dblp.org/db/conf/pldi/
+2014	paper	Affinity-based hash tables	Brian Gernhardt#162/9711;Rahman Lavaee#120/7701;Chen Ding#83/2822-1	https://dblp.org/db/conf/pldi/
+2014	paper	Feedback directed optimization of TCMalloc	Sangho Lee#17/5702-5;Teresa Johnson#07/7900;Easwaran Raman#33/4037	https://dblp.org/db/conf/pldi/
+2014	paper	Main memory and cache performance of intel sandy bridge and AMD bulldozer	Daniel Molka#75/7750;Daniel Hackenberg#28/235;Robert Schöne#72/6192	https://dblp.org/db/conf/pldi/
+2014	paper	Nonvolatile memory is a broken time machine	Benjamin Ransford#08/5873;Brandon Lucia#18/6801	https://dblp.org/db/conf/pldi/
+2014	paper	O-structures: semantics for versioned memory	Eran Gilad#162/9757;Eric W. Mackay#162/9704;Mark Oskin#o/MarkOskin;Yoav Etsion#89/6105	https://dblp.org/db/conf/pldi/
+2014	paper	Outlawing ghosts: avoiding out-of-thin-air results	Hans-Juergen Boehm#43/2339;Brian Demsky#47/3381	https://dblp.org/db/conf/pldi/
+2014	paper	Trash in cache: detecting eternally silent stores	Jonathan A. Shidal#115/8963;Zachary Gottlieb#162/9739;Ron K. Cytron#c/RCytron;Krishna M. Kavi#k/KrishnaMKavi	https://dblp.org/db/conf/pldi/

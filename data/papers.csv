@@ -1,0 +1,115 @@
+edition,year,kind,title,people,session,track,programme
+1,2002,session,Papers,,,,mspc2002.txt
+1,2002,paper,Compiler-directed run-time monitoring of program data access,Chen Ding; Yutao Zhong,Papers,,mspc2002.txt
+1,2002,paper,Automatic pool allocation for disjoint data structures,Chris Lattner; Vikram S. Adve,Papers,,mspc2002.txt
+1,2002,paper,Older-first garbage collection in practice: evaluation in Java Virtual Machine,Darko Stefanovic; Matthew Hertz; Stephen M. Blackburn; Kathryn S. McKinley; J. Eliot B. Moss,Papers,,mspc2002.txt
+1,2002,paper,Calculating stack distances efficiently,George Almási; Calin Cascaval; David A. Padua,Papers,,mspc2002.txt
+1,2002,paper,The cache behaviour of large lazy functional programs on stock hardware,Nicholas Nethercote; Alan Mycroft,Papers,,mspc2002.txt
+1,2002,paper,From simulation to practice: cache performance study of a Prolog system,Ricardo Lopes; Luís Fernando Castro; Vítor Santos Costa,Papers,,mspc2002.txt
+1,2002,paper,Multi-ovjective abstract data type refinement for mapping tables in telecom network applications,Chantal Ykman-Couvreur; Jurgen Lambrecht; A. Van Der Togt; Francky Catthoor,Papers,,mspc2002.txt
+1,2002,paper,A proposal for a new hardware cache monitoring architecture,Martin Schulz; Jie Tao; Jürgen Jeitner; Wolfgang Karl,Papers,,mspc2002.txt
+1,2002,paper,The performance advantage of applying compression to the memory system,Nihar R. Mahapatra; Jiangjiang Liu; Krishnan Sundaresan,Papers,,mspc2002.txt
+1,2002,paper,An efficient static analysis algorithm to detect redundant memory operations,Keith D. Cooper; Li Xu,Papers,,mspc2002.txt
+2,2004,session,Organizers,,,,mspc2004.txt
+2,2004,talk,Organizing committee,Chen Ding (organizer); Stephen M. Blackburn (organizer),Organizers,,mspc2004.txt
+2,2004,session,Papers,,,,mspc2004.txt
+2,2004,paper,Instruction combining for coalescing memory accesses using global code motion,Motohiro Kawahito; Hideaki Komatsu; Toshio Nakatani,Papers,,mspc2004.txt
+2,2004,paper,Automatic blocking of QR and LU factorizations for locality,Qing Yi; Ken Kennedy; Haihang You; Keith Seymour; Jack J. Dongarra,Papers,,mspc2004.txt
+2,2004,paper,Metrics and models for reordering transformations,Michelle Mills Strout; Paul D. Hovland,Papers,,mspc2004.txt
+2,2004,paper,Polar opposites: next generation languages and architectures,Kathryn S. McKinley,Papers,,mspc2004.txt
+2,2004,paper,Improving trace cache hit rates using the sliding window fill mechanism and fill select table,Muhammad Shaaban; Edward Mulrane,Papers,,mspc2004.txt
+2,2004,paper,An empirical performance analysis of commodity memories in commodity servers,Darren J. Kerbyson; Michael Lang; Gene Patino; Hossein Amidi,Papers,,mspc2004.txt
+2,2004,paper,Programmer specified pointer independence,David Koes; Mihai Budiu; Girish Venkataramani,Papers,,mspc2004.txt
+2,2004,paper,Reuse-distance-based miss-rate prediction on a per instruction basis,Changpeng Fang; Steve Carr; Soner Önder; Zhenlin Wang,Papers,,mspc2004.txt
+3,2005,session,Organizers,,,,mspc2005.txt
+3,2005,talk,Organizing committee,Brad Calder (organizer); Benjamin G. Zorn (organizer),Organizers,,mspc2005.txt
+3,2005,session,Papers,,,,mspc2005.txt
+3,2005,paper,Recursive data structure profiling,Easwaran Raman; David I. August,Papers,,mspc2005.txt
+3,2005,paper,Application analysis using memory pressure,Kartik Sudeep; Ahmed Gheith,Papers,,mspc2005.txt
+3,2005,paper,Transparent pointer compression for linked data structures,Chris Lattner; Vikram S. Adve,Papers,,mspc2005.txt
+3,2005,paper,Impact of modern memory subsystems on cache optimizations for stencil computations,Shoaib Kamil; Parry Husbands; Leonid Oliker; John Shalf; Katherine A. Yelick,Papers,,mspc2005.txt
+3,2005,paper,Performance characteristics of MAUI: an intelligent memory system architecture,Justin Teller; Charles B. Silio Jr.; Bruce L. Jacob,Papers,,mspc2005.txt
+3,2005,paper,On the importance of optimizing the configuration of stream prefetchers,Ilya Ganusov; Martin Burtscher,Papers,,mspc2005.txt
+3,2005,paper,"Gated memory control for memory monitoring, leak detection and garbage collection",Chen Ding; Chengliang Zhang; Xipeng Shen; Mitsunori Ogihara,Papers,,mspc2005.txt
+3,2005,paper,A locality-improving dynamic memory allocator,Yi Feng; Emery D. Berger,Papers,,mspc2005.txt
+4,2006,session,Organizers,,,,mspc2006.txt
+4,2006,talk,Organizing committee,Antony L. Hosking (organizer); Ali-Reza Adl-Tabatabai (organizer),Organizers,,mspc2006.txt
+4,2006,session,Papers,,,,mspc2006.txt
+4,2006,paper,Deconstructing process isolation,Mark Aiken; Manuel Fähndrich; Chris Hawblitzel; Galen C. Hunt; James R. Larus,Papers,,mspc2006.txt
+4,2006,paper,Reliability-aware data placement for partial memory protection in embedded processors,Mojtaba Mehrara; Todd M. Austin,Papers,,mspc2006.txt
+4,2006,paper,Smarter garbage collection with simplifiers,Melissa E. O'Neill; F. Warren Burton,Papers,,mspc2006.txt
+4,2006,paper,Efficient pattern mining on shared memory systems: implications for chip multiprocessor architectures,Gregory Buehrer; Yen-Kuang Chen; Srinivasan Parthasarathy; Anthony D. Nguyen; Amol Ghoting; Daehyun Kim,Papers,,mspc2006.txt
+4,2006,paper,Seven at one stroke: results from a cache-oblivious paradigm for scalable matrix algorithms,Michael D. Adams; David S. Wise,Papers,,mspc2006.txt
+4,2006,paper,Implicit and explicit optimizations for stencil computations,Shoaib Kamil; Kaushik Datta; Samuel Williams; Leonid Oliker; John Shalf; Katherine A. Yelick,Papers,,mspc2006.txt
+4,2006,paper,Keynote talk challenges in chip multiprocessor memory systems,David A. Wood,Papers,,mspc2006.txt
+4,2006,paper,What do high-level memory models mean for transactions?,Dan Grossman; Jeremy Manson; William W. Pugh,Papers,,mspc2006.txt
+4,2006,paper,Memory models for open-nested transactions,Kunal Agrawal; Charles E. Leiserson; Jim Sukha,Papers,,mspc2006.txt
+4,2006,paper,Atomicity via source-to-source translation,Benjamin Hindman; Dan Grossman,Papers,,mspc2006.txt
+4,2006,paper,A flexible data to L2 cache mapping approach for future multicore processors,Lei Jin; Hyunjin Lee; Sangyeun Cho,Papers,,mspc2006.txt
+4,2006,paper,A comprehensive study of hardware/software approaches to improve TLB performance for java applications on embedded systems,Jinzhan Peng; Guei-Yuan Lueh; Gansha Wu; Xiaogang Gou; Ryan N. Rakvic,Papers,,mspc2006.txt
+5,2008,session,Organizers,,,,mspc2008.txt
+5,2008,talk,Organizing committee,Emery D. Berger (organizer); Brad Chen (organizer),Organizers,,mspc2008.txt
+5,2008,session,Papers,,,,mspc2008.txt
+5,2008,paper,General and efficient locking without blocking,Yannis Smaragdakis; Anthony Kay; Reimer Behrends; Michal Young,Papers,,mspc2008.txt
+5,2008,paper,Concurrency control with data coloring,Luis Ceze; Christoph von Praun; Calin Cascaval; Pablo Montesinos; Josep Torrellas,Papers,,mspc2008.txt
+5,2008,paper,The potential for variable-granularity access tracking for optimistic parallelism,Mihai Burcea; J. Gregory Steffan; Cristiana Amza,Papers,,mspc2008.txt
+5,2008,paper,Reasoning about the ARM weakly consistent memory model,Nathan Chong; Samin Ishtiaq,Papers,,mspc2008.txt
+5,2008,paper,IWannaBit!,Cliff Click,Papers,,mspc2008.txt
+5,2008,paper,What can performance counters do for memory subsystem analysis?,Stéphane Eranian,Papers,,mspc2008.txt
+5,2008,paper,"The case for simple, visible cache coherency",Robert Kunz; Mark Horowitz,Papers,,mspc2008.txt
+5,2008,paper,GC assertions: using the garbage collector to check heap properties,Edward Aftandilian; Samuel Z. Guyer,Papers,,mspc2008.txt
+6,2011,session,Organizers,,,,mspc2011.txt
+6,2011,talk,Organizing committee,Jeffrey S. Vetter (organizer); Madanlal Musuvathi (organizer); Xipeng Shen (organizer),Organizers,,mspc2011.txt
+6,2011,session,Papers,,,,mspc2011.txt
+6,2011,paper,There is nothing wrong with out-of-thin-air: compiler optimization and memory models,Clark Verbrugge; Allan Kielstra; Yi Zhang,Papers,,mspc2011.txt
+6,2011,paper,A programming model for deterministic task parallelism,Polyvios Pratikakis; Hans Vandierendonck; Spyros Lyberis; Dimitrios S. Nikolopoulos,Papers,,mspc2011.txt
+6,2011,paper,Performance implications of fence-based memory models,Hans-Juergen Boehm,Papers,,mspc2011.txt
+6,2011,paper,How to fit program footprint curves,Xiaoya Xiang; Bin Bao,Papers,,mspc2011.txt
+6,2011,paper,Extended sequential reasoning for data-race-free programs,Laura Effinger-Dean; Hans-Juergen Boehm; Dhruva R. Chakrabarti; Pramod G. Joisha,Papers,,mspc2011.txt
+6,2011,paper,Data-race exceptions have benefits beyond the memory model,Benjamin P. Wood; Luis Ceze; Dan Grossman,Papers,,mspc2011.txt
+6,2011,paper,The impact of diverse memory architectures on multicore consumer software: an industrial perspective from the video games domain,George Russell; Colin Riley; Neil Henning; Uwe Dolinsky; Andrew Richards; Alastair F. Donaldson; Alexander S. van Amesfoort,Papers,,mspc2011.txt
+6,2011,paper,Let there be light!: the future of memory systems is photonics and 3D stacking,Keren Bergman; Gilbert Hendry; Paul Hargrove; John Shalf; Bruce L. Jacob; K. Scott Hemmert; Arun Rodrigues; David R. Resnick,Papers,,mspc2011.txt
+6,2011,paper,Minor memory references matter in collaborative caching,Xiaoming Gu,Papers,,mspc2011.txt
+6,2011,paper,Garbage collection for multicore NUMA machines,Sven Auhagen; Lars Bergstrom; Matthew Fluet; John H. Reppy,Papers,,mspc2011.txt
+6,2011,paper,Deferred gratification: engineering for high performance garbage collection from the get go,Ivan Jibaja; Stephen M. Blackburn; Mohammad R. Haghighat; Kathryn S. McKinley,Papers,,mspc2011.txt
+6,2011,paper,Approximating inclusion-based points-to analysis,Rupesh Nasre,Papers,,mspc2011.txt
+7,2012,session,Organizers,,,,mspc2012.txt
+7,2012,talk,Organizing committee,Lixin Zhang (organizer); Onur Mutlu (organizer),Organizers,,mspc2012.txt
+7,2012,session,Papers,,,,mspc2012.txt
+7,2012,paper,Can parallel data structures rely on automatic memory managers?,Erez Petrank,Papers,,mspc2012.txt
+7,2012,paper,Identifying optimal multicore cache hierarchies for loop-based parallel programs via reuse distance analysis,Meng-Ju Wu; Donald Yeung,Papers,,mspc2012.txt
+7,2012,paper,Can seqlocks get along with programming language memory models?,Hans-Juergen Boehm,Papers,,mspc2012.txt
+7,2012,paper,Rank idle time prediction driven last-level cache writeback,Zhe Wang; Samira Manabi Khan; Daniel A. Jiménez,Papers,,mspc2012.txt
+7,2012,paper,Trace-driven simulation of memory system scheduling in multithread application,Pengfei Zhu; Mingyu Chen; Yungang Bao; Licheng Chen; Yongbing Huang,Papers,,mspc2012.txt
+7,2012,paper,Parallel memory defragmentation on a GPU,Ronald Veldema; Michael Philippsen,Papers,,mspc2012.txt
+7,2012,paper,Analysis of pure methods using garbage collection,Erik Österlund; Welf Löwe,Papers,,mspc2012.txt
+7,2012,paper,Towards region-based memory management for Go,Matthew Davis; Peter Schachte; Zoltan Somogyi; Harald Søndergaard,Papers,,mspc2012.txt
+7,2012,paper,A higher order theory of locality,Chen Ding; Xiaoya Xiang,Papers,,mspc2012.txt
+7,2012,paper,Supporting virtual memory in GPGPU without supporting precise exceptions,Hyesoon Kim,Papers,,mspc2012.txt
+7,2012,paper,A study towards optimal data layout for GPU computing,Eddy Z. Zhang; Han Li; Xipeng Shen,Papers,,mspc2012.txt
+7,2012,paper,Design space exploration of memory model for heterogeneous computing,Jieun Lim; Hyesoon Kim,Papers,,mspc2012.txt
+7,2012,paper,Defensive loop tiling for multi-core processor,Bin Bao; Xiaoya Xiang,Papers,,mspc2012.txt
+8,2013,session,Papers,,,,mspc2013.txt
+8,2013,paper,APE: accelerator processor extensions to optimize data-compute co-location,Ganesh Venkatesh,Papers,,mspc2013.txt
+8,2013,paper,A study of data structures with a deep heap shape,Haggai Eran; Erez Petrank,Papers,,mspc2013.txt
+8,2013,paper,Introducing kernel-level page reuse for high performance computing,Sébastien Valat; Marc Pérache; William Jalby,Papers,,mspc2013.txt
+8,2013,paper,A low overhead method for recovering unused memory inside regions,Matthew Davis; Peter Schachte; Zoltan Somogyi; Harald Søndergaard,Papers,,mspc2013.txt
+8,2013,paper,Software-controlled transparent management of heterogeneous memory resources in virtualized systems,Min Lee; Vishal Gupta; Karsten Schwan,Papers,,mspc2013.txt
+8,2013,paper,Program-centric cost models for locality,Guy E. Blelloch; Jeremy T. Fineman; Phillip B. Gibbons; Harsha Vardhan Simhadri,Papers,,mspc2013.txt
+8,2013,paper,A new perspective on processing-in-memory architecture design,Dong Ping Zhang; Nuwan Jayasena; Alexander Lyashevsky; Joseph L. Greathouse; Mitesh R. Meswani; Mark Nutter; Mike Ignatowski,Papers,,mspc2013.txt
+8,2013,paper,A coldness metric for cache optimization,Raj Parihar; Chen Ding; Michael C. Huang,Papers,,mspc2013.txt
+8,2013,paper,All-window data liveness,Pengcheng Li; Chen Ding,Papers,,mspc2013.txt
+8,2013,paper,Software-level scheduling to exploit non-uniformly shared data cache on GPGPU,Bo Wu; Weilin Wang; Xipeng Shen,Papers,,mspc2013.txt
+8,2013,paper,Cache rationing for multicore,Jacob Brock; Chen Ding,Papers,,mspc2013.txt
+8,2013,paper,Analyzing locality of memory references in GPU architectures,Saurabh Gupta; Ping Xiang; Huiyang Zhou,Papers,,mspc2013.txt
+9,2014,session,Organizers,,,,mspc2014.txt
+9,2014,talk,Organizing committee,Jeremy Singer (organizer); Milind Kulkarni (organizer); Tim Harris (organizer),Organizers,,mspc2014.txt
+9,2014,session,Papers,,,,mspc2014.txt
+9,2014,paper,A study of connected object locality in NUMA heaps,Khaled Alnowaiser,Papers,,mspc2014.txt
+9,2014,paper,Affinity-based hash tables,Brian Gernhardt; Rahman Lavaee; Chen Ding,Papers,,mspc2014.txt
+9,2014,paper,Feedback directed optimization of TCMalloc,Sangho Lee; Teresa Johnson; Easwaran Raman,Papers,,mspc2014.txt
+9,2014,paper,Main memory and cache performance of intel sandy bridge and AMD bulldozer,Daniel Molka; Daniel Hackenberg; Robert Schöne,Papers,,mspc2014.txt
+9,2014,paper,Nonvolatile memory is a broken time machine,Benjamin Ransford; Brandon Lucia,Papers,,mspc2014.txt
+9,2014,paper,O-structures: semantics for versioned memory,Eran Gilad; Eric W. Mackay; Mark Oskin; Yoav Etsion,Papers,,mspc2014.txt
+9,2014,paper,Outlawing ghosts: avoiding out-of-thin-air results,Hans-Juergen Boehm; Brian Demsky,Papers,,mspc2014.txt
+9,2014,paper,Trash in cache: detecting eternally silent stores,Jonathan A. Shidal; Zachary Gottlieb; Ron K. Cytron; Krishna M. Kavi,Papers,,mspc2014.txt

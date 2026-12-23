@@ -1,0 +1,19 @@
+# MSPC 2012, held with PLDI 2012
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Lixin Zhang {Lixin Zhang Dblpfcxfgbf} [organizer]; Onur Mutlu {Onur Mutlu Dblpmxonurmutlu} [organizer]
+@session Papers | 
+Can parallel data structures rely on automatic memory managers? | Erez Petrank {Erez Petrank Dblpcjxdcih}
+Identifying optimal multicore cache hierarchies for loop-based parallel programs via reuse distance analysis | Meng-Ju Wu {Meng-Ju Wu Dblpbixbahac}; Donald Yeung {Donald Yeung Dblpyxdonaldyeung}
+Can seqlocks get along with programming language memory models? | Hans-Juergen Boehm {Hans-Juergen Boehm Dblpedxcddj}
+Rank idle time prediction driven last-level cache writeback | Zhe Wang {Zhe Wang Dblphfxdbfiycd}; Samira Manabi Khan {Samira Manabi Khan Dblpabxjadc}; Daniel A. Jiménez {Daniel A. Jiménez Dblpjgxcbfb}
+Trace-driven simulation of memory system scheduling in multithread application | Pengfei Zhu {Pengfei Zhu Dblpeaxgbhc}; Mingyu Chen {Mingyu Chen Dblpgcxfffi}; Yungang Bao {Yungang Bao Dblpaixgjdh}; Licheng Chen {Licheng Chen Dblphbxjhah}; Yongbing Huang {Yongbing Huang Dblpijxidhi}
+Parallel memory defragmentation on a GPU | Ronald Veldema {Ronald Veldema Dblpcfxbfid}; Michael Philippsen {Michael Philippsen Dblpjdxbghc}
+Analysis of pure methods using garbage collection | Erik Österlund {Erik Österlund Dblpbcaxaicd}; Welf Löwe {Welf Löwe Dblplxwelflowe}
+Towards region-based memory management for Go | Matthew Davis {Matthew Davis Dblphhxbaaebyb}; Peter Schachte {Peter Schachte Dblphbxcbe}; Zoltan Somogyi {Zoltan Somogyi Dblpsxzoltansomogyi}; Harald Søndergaard {Harald Søndergaard Dblpsxharaldsondergaard}
+A higher order theory of locality | Chen Ding {Chen Ding Dblpidxciccyb}; Xiaoya Xiang {Xiaoya Xiang Dblpghxjbbg}
+Supporting virtual memory in GPGPU without supporting precise exceptions | Hyesoon Kim {Hyesoon Kim Dblpihxfhed}
+A study towards optimal data layout for GPU computing | Eddy Z. Zhang {Eddy Z. Zhang Dblpjdxbaea}; Han Li {Han Li Dblpahxbecj}; Xipeng Shen {Xipeng Shen Dblpdgxebhc}
+Design space exploration of memory model for heterogeneous computing | Jieun Lim {Jieun Lim Dblpbcaxahhdyb}; Hyesoon Kim {Hyesoon Kim Dblpihxfhed}
+Defensive loop tiling for multi-core processor | Bin Bao {Bin Bao Dblpbjxjbbh}; Xiaoya Xiang {Xiaoya Xiang Dblpghxjbbg}

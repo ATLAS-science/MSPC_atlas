@@ -1,0 +1,14 @@
+# MSPC 2004, held with PLDI 2004
+# source: https://dblp.org/db/conf/ACMmsp/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Chen Ding {Chen Ding Dblpidxcicc} [organizer]; Stephen M. Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn} [organizer]
+@session Papers | 
+Instruction combining for coalescing memory accesses using global code motion | Motohiro Kawahito {Motohiro Kawahito Dblphcxccdd}; Hideaki Komatsu {Hideaki Komatsu Dblpcbxfcie}; Toshio Nakatani {Toshio Nakatani Dblpfhxggaj}
+Automatic blocking of QR and LU factorizations for locality | Qing Yi {Qing Yi Dblpgexdeei}; Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}; Haihang You {Haihang You Dblpijxeeje}; Keith Seymour {Keith Seymour Dblpgjxcijc}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
+Metrics and models for reordering transformations | Michelle Mills Strout {Michelle Mills Strout Dblpagxcj}; Paul D. Hovland {Paul D. Hovland Dblphjxdbed}
+Polar opposites: next generation languages and architectures | Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}
+Improving trace cache hit rates using the sliding window fill mechanism and fill select table | Muhammad Shaaban {Muhammad Shaaban Dblpabxf}; Edward Mulrane {Edward Mulrane Dblpdhxefcf}
+An empirical performance analysis of commodity memories in commodity servers | Darren J. Kerbyson {Darren J. Kerbyson Dblpgbxehfa}; Michael Lang {Michael Lang Dblpaaxbghj}; Gene Patino {Gene Patino Dblpjfxgdgd}; Hossein Amidi {Hossein Amidi Dblpjgxdfbh}
+Programmer specified pointer independence | David Koes {David Koes Dblpkxdavidryankoes}; Mihai Budiu {Mihai Budiu Dblpbxmihaibudiu}; Girish Venkataramani {Girish Venkataramani Dblpibxfghh}
+Reuse-distance-based miss-rate prediction on a per instruction basis | Changpeng Fang {Changpeng Fang Dblpcfxbbeb}; Steve Carr {Steve Carr Dblpgexeeai}; Soner Önder {Soner Önder Dblphjxgddd}; Zhenlin Wang {Zhenlin Wang Dblpiixfcjeyd}

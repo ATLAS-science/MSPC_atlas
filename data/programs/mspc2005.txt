@@ -1,0 +1,14 @@
+# MSPC 2005, held with PLDI 2005
+# source: https://dblp.org/db/conf/ACMmsp/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Brad Calder {Brad Calder Dblpcxbradcalder} [organizer]; Benjamin G. Zorn {Benjamin G. Zorn Dblpzxbgzorn} [organizer]
+@session Papers | 
+Recursive data structure profiling | Easwaran Raman {Easwaran Raman Dblpddxeadh}; David I. August {David I. August Dblpbjxfacf}
+Application analysis using memory pressure | Kartik Sudeep {Kartik Sudeep Dblpbaxbbbd}; Ahmed Gheith {Ahmed Gheith Dblpahxbdec}
+Transparent pointer compression for linked data structures | Chris Lattner {Chris Lattner Dblpiixfghg}; Vikram S. Adve {Vikram S. Adve Dblphixeedi}
+Impact of modern memory subsystems on cache optimizations for stencil computations | Shoaib Kamil {Shoaib Kamil Dblpfhxdfcd}; Parry Husbands {Parry Husbands Dblpicxbbej}; Leonid Oliker {Leonid Oliker Dblphexbiab}; John Shalf {John Shalf Dblpeaxcbjh}; Katherine A. Yelick {Katherine A. Yelick Dblpyxkayelick}
+Performance characteristics of MAUI: an intelligent memory system architecture | Justin Teller {Justin Teller Dblpigxbiic}; Charles B. Silio Jr. {Charles B. Silio Jr. Dblpefxiab}; Bruce L. Jacob {Bruce L. Jacob Dblpjexeagh}
+On the importance of optimizing the configuration of stream prefetchers | Ilya Ganusov {Ilya Ganusov Dblpiaxehad}; Martin Burtscher {Martin Burtscher Dblpjdxjad}
+Gated memory control for memory monitoring, leak detection and garbage collection | Chen Ding {Chen Ding Dblpidxciccyb}; Chengliang Zhang {Chengliang Zhang Dblpgfxbffg}; Xipeng Shen {Xipeng Shen Dblpdgxebhc}; Mitsunori Ogihara {Mitsunori Ogihara Dblpoxmitsunoriogihara}
+A locality-improving dynamic memory allocator | Yi Feng {Yi Feng Dblpdjxghfi}; Emery D. Berger {Emery D. Berger Dblpjixeeih}
